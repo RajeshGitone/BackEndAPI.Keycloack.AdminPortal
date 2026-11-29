@@ -1,0 +1,21 @@
+﻿using System;
+using System.ComponentModel.DataAnnotations;
+
+namespace Keycloak.ASPNet.Angular.Api.DTOs.DeActivationReasonDTO
+{
+    public class CreateDeActivationReasonDto
+    {
+        [Required]
+        public string Description { get; set; }
+
+        public string? Ar_Description { get; set; }
+
+        public bool? IsActive { get; set; }
+
+        public int? CityId { get; set; }
+
+        public string? CreatedBy { get; set; }
+
+        public DateTime? CreatedDateTime { get; set; } = DateTime.UtcNow;
+    }
+}

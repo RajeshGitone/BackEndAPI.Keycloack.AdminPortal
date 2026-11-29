@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/Keycloak.ASPNet.Angular.Api/obj/Debug/net8.0
+/Keycloak.ASPNet.Angular.Api/obj/Release/net8.0
+/Keycloak.ASPNet.Angular.Api/obj

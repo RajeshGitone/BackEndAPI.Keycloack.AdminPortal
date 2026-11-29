@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>D:\NewCode Working\10-12-2024 Latest API Jai\backend\backend\Keycloak.ASPNet.Angular.Api\bin\Release\net8.0\publish\</_PublishTargetUrl>
+    <History>True|2025-01-07T12:02:19.9183492Z||;True|2025-01-06T11:23:35.3161347+05:30||;True|2025-01-02T18:01:48.7528635+05:30||;True|2024-12-23T09:53:11.3317046+05:30||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="ABQAIQDB">
+      <Value>Data Source=192.168.2.142,1433%3b Initial Catalog=ABQAIQDB_Prod_August%3b User ID=BO%3bPassword=BOTeam%40194%3bTrustServerCertificate=true%3bPersist Security Info=True%3bMax Pool Size=50000%3bPooling=True%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>
